@@ -1,0 +1,9 @@
+{
+	"app_title": "Aufzugsystem",
+	"call_elevator": "Aufzug rufen",
+	"floor": "Stockwerk {{number}}",
+	"demo_components": "Demo-Komponenten",
+	"settings": {
+		"numberOfFloors": "Anzahl der Stockwerke"
+	}
+}

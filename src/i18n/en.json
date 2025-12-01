@@ -1,0 +1,9 @@
+{
+	"app_title": "Elevator System",
+	"call_elevator": "Call Elevator",
+	"floor": "Floor {{number}}",
+	"demo_components": "Demo Components",
+	"settings": {
+		"numberOfFloors": "Number of Floors"
+	}
+}
