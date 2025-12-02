@@ -3,11 +3,32 @@ import type { JSX } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Button, Box } from 'theme-ui';
 
-const SettingsForm = (): JSX.Element => {
+const SettingsForm = ({
+	onSave,
+}: {
+	onSave: (s: any) => void;
+}): JSX.Element => {
 	const { t } = useTranslation();
 
+	const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+		event.preventDefault();
+		const form = event.currentTarget;
+
+		const buildings = Number(
+			(form.elements.namedItem('buildings') as HTMLInputElement).value,
+		);
+		const floors = Number(
+			(form.elements.namedItem('floors') as HTMLInputElement).value,
+		);
+		const elevators = Number(
+			(form.elements.namedItem('elevators') as HTMLInputElement).value,
+		);
+
+		onSave({ buildings, floors, elevators });
+	};
+
 	return (
-		<Form.Root onSubmit={(e) => e.preventDefault()}>
+		<Form.Root onSubmit={handleSubmit}>
 			<Box
 				sx={{
 					display: 'flex',
@@ -17,6 +38,17 @@ const SettingsForm = (): JSX.Element => {
 					width: '100%',
 				}}
 			>
+				<Box sx={{ width: '100%' }}>
+					<Form.Field name='buildings'>
+						<Form.Label>
+							{t('settings.numberOfBuildings')}
+						</Form.Label>
+						<Form.Control asChild>
+							<input type='number' defaultValue={1} min={1} />
+						</Form.Control>
+					</Form.Field>
+				</Box>
+
 				<Box sx={{ width: '100%' }}>
 					<Form.Field name='floors'>
 						<Form.Label>{t('settings.numberOfFloors')}</Form.Label>
@@ -31,13 +63,14 @@ const SettingsForm = (): JSX.Element => {
 
 				<Box sx={{ width: '100%' }}>
 					<Form.Field name='elevators'>
-						<Form.Label>Number of Elevators</Form.Label>
+						<Form.Label>
+							{t('settings.numberOfElevators')}
+						</Form.Label>
 						<Form.Control asChild>
 							<input type='number' defaultValue={2} min={1} />
 						</Form.Control>
 					</Form.Field>
 				</Box>
-
 				<Box
 					sx={{
 						display: 'flex',

@@ -1,9 +1,12 @@
 {
 	"app_title": "Elevator System",
-	"call_elevator": "Call Elevator",
+	"call_elevator": "Call to Floor",
 	"floor": "Floor {{number}}",
 	"demo_components": "Demo Components",
 	"settings": {
-		"numberOfFloors": "Number of Floors"
-	}
+		"numberOfBuildings": "Number of Buildings",
+		"numberOfFloors": "Number of Floors",
+		"numberOfElevators": "Number of Elevators"
+	},
+	"elevator_simulation": "Elevator Simulation"
 }

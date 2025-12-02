@@ -1,9 +1,12 @@
 {
 	"app_title": "Aufzugsystem",
-	"call_elevator": "Aufzug rufen",
+	"call_elevator": "Aufruf Etage",
 	"floor": "Stockwerk {{number}}",
 	"demo_components": "Demo-Komponenten",
 	"settings": {
-		"numberOfFloors": "Anzahl der Stockwerke"
-	}
+		"numberOfBuildings": "Anzahl der Gebäude",
+		"numberOfFloors": "Anzahl der Etagen",
+		"numberOfElevators": "Anzahl der Aufzüge"
+	},
+	"elevator_simulation": "Aufzugsimulation"
 }

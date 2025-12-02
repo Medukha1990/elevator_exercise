@@ -22,7 +22,7 @@ const Header = (): JSX.Element => {
 				alignItems: 'center',
 				flexDirection: ['column', 'row'],
 				justifyContent: ['center', 'space-between'],
-				padding: [2, 3],
+
 				width: '100%',
 			}}
 		>
